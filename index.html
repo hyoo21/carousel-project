@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Carousel & Card Slider</title>
+    <link rel="stylesheet" href="static/style.css" />
+</head>
+<body>
+  <main class="page">
+    <h1>Featured Tech Highlights</h1>
+
+    <!-- IMAGE CAROUSEL -->
+    <section class="carousel" id="imageCarousel">
+      <div class="slides-wrap">
+        <div class="slide active">
+          <img src="img/bangun.jpg" alt="Gambar 1">
+          <div class="caption">Bangun Solusi Digital yang Lebih Cepat & Modern</div>
+        </div>
+        <div class="slide">
+          <img src="img/desainuiux.jpg" alt="Gambar 2">
+          <div class="caption">Desain UI/UX Futuristik untuk Pengalaman Maksimal</div>
+        </div>
+        <div class="slide">
+          <img src="img/teknologi.jpg" alt="Gambar 3">
+          <div class="caption">Teknologi yang Mendorong Inovasi Tanpa Batas</div>
+        </div>
+      </div>
+
+      <button class="nav prev" aria-label="Previous slide">&larr;</button>
+      <button class="nav next" aria-label="Next slide">&rarr;</button>
+
+      <div class="dots" aria-hidden="false"></div>
+    </section>
+
+    <hr />
+
+    <h1>Our Core Services</h1>
+
+    <!-- CARD SLIDER -->
+    <section class="card-slider" id="cardSlider">
+      <div class="cards-wrap">
+        <article class="card active">
+          <img src="img/frontend.jpg" alt="Card 1">
+          <h3>Frontend Development</h3>
+          <p>Membangun tampilan website yang responsif, cepat, dan modern menggunakan HTML, CSS, dan JavaScript.</p>
+        </article>
+
+        <article class="card">
+          <img src="img/backend.jpg" alt="Card 2">
+          <h3>Backend Engineering</h3>
+          <p>Mengembangkan sistem server yang aman, scalable, dan stabil untuk mendukung aplikasi Anda.</p>
+        </article>
+
+        <article class="card">
+          <img src="img/cloud.jpg" alt="Card 3">
+          <h3>Cloud & Deployment</h3>
+          <p>Integrasi cloud, CI/CD, dan automasi untuk memastikan aplikasi selalu siap digunakan.</p>
+        </article>
+
+        <article class="card">
+          <img src="img/uiux.jpg" alt="Card 4">
+          <h3>UI/UX Design</h3>
+          <p>Menciptakan desain antarmuka yang estetis, bersih, dan mudah digunakan untuk semua pengguna.</p>
+        </article>
+      </div>
+
+      <button class="nav prev" aria-label="Previous card">&larr;</button>
+      <button class="nav next" aria-label="Next card">&rarr;</button>
+      <div class="dots" aria-hidden="false"></div>
+    </section>
+  </main>
+
+  <script src="static/script.js"></script>
+</body>
+</html>
